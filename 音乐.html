@@ -1,0 +1,1714 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI乡村音乐播客 | Billboard登顶现象解析</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #8B4513;
+            --secondary-color: #D2691E;
+            --accent-color: #CD853F;
+            --light-bg: #F5F5DC;
+            --card-bg: #FFF8DC;
+            --dark-brown: #654321;
+            --text-color: #3E2723;
+            --border-radius: 8px;
+            --shadow: 0 4px 12px rgba(139, 69, 19, 0.15);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background-color: var(--light-bg);
+            color: var(--text-color);
+            line-height: 1.6;
+            font-size: 17px;
+            font-family: 'Source Sans Pro', sans-serif;
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23d2691e' fill-opacity='0.1' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            margin-bottom: 30px;
+            position: relative;
+        }
+        
+        header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 150px;
+            height: 4px;
+            background: linear-gradient(to right, var(--primary-color), var(--secondary-color), var(--primary-color));
+            border-radius: 2px;
+        }
+        
+        .university-info {
+            font-size: 0.9rem;
+            color: var(--secondary-color);
+            margin-bottom: 10px;
+            font-weight: 500;
+            letter-spacing: 1px;
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            font-family: 'Playfair Display', serif;
+            color: var(--primary-color);
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+        
+        .subtitle {
+            font-size: 1.3rem;
+            color: var(--secondary-color);
+            font-weight: 400;
+            max-width: 700px;
+            margin: 0 auto;
+            font-style: italic;
+        }
+        
+        .card {
+            background-color: var(--card-bg);
+            border-radius: var(--border-radius);
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: var(--shadow);
+            border-left: 5px solid var(--primary-color);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 80px;
+            height: 80px;
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%238B4513' opacity='0.1'%3E%3Cpath d='M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z'/%3E%3C/svg%3E") no-repeat;
+            background-size: contain;
+        }
+        
+        .card h2 {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            font-size: 1.6rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            font-family: 'Playfair Display', serif;
+            cursor: pointer;
+        }
+        
+        .card h2 i {
+            margin-right: 12px;
+            color: var(--accent-color);
+            transition: transform 0.3s ease;
+        }
+        
+        .card h2:hover i {
+            transform: scale(1.2);
+        }
+        
+        .artist-info {
+            display: flex;
+            align-items: center;
+            margin-bottom: 25px;
+            padding: 20px;
+            background: linear-gradient(to right, rgba(139, 69, 19, 0.05), rgba(205, 133, 63, 0.05));
+            border-radius: var(--border-radius);
+            border: 1px solid rgba(139, 69, 19, 0.1);
+        }
+        
+        .artist-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 20px;
+            color: white;
+            font-size: 2rem;
+            overflow: hidden;
+            border: 3px solid var(--accent-color);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .artist-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .artist-details h3 {
+            font-size: 1.4rem;
+            margin-bottom: 5px;
+            color: var(--primary-color);
+        }
+        
+        .artist-details p {
+            color: var(--secondary-color);
+            font-size: 0.95rem;
+        }
+        
+        .song-list {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            border: 1px solid rgba(139, 69, 19, 0.2);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+        }
+        
+        .song-list th {
+            text-align: left;
+            padding: 15px 10px;
+            background-color: rgba(139, 69, 19, 0.1);
+            color: var(--primary-color);
+            font-weight: 600;
+            border-bottom: 1px solid rgba(139, 69, 19, 0.2);
+        }
+        
+        .song-list td {
+            padding: 12px 10px;
+            border-bottom: 1px solid rgba(139, 69, 19, 0.1);
+        }
+        
+        .song-list tr:last-child td {
+            border-bottom: none;
+        }
+        
+        .song-list tr:hover {
+            background-color: rgba(205, 133, 63, 0.05);
+        }
+        
+        .song-list .popular {
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+        
+        .play-btn {
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .play-btn:hover {
+            background-color: var(--secondary-color);
+            transform: scale(1.1);
+        }
+        
+        .play-btn.playing {
+            background-color: var(--accent-color);
+        }
+        
+        .audio-player {
+            width: 100%;
+            margin-top: 10px;
+            display: none;
+        }
+        
+        .audio-container {
+            margin-top: 15px;
+            padding: 15px;
+            background-color: rgba(205, 133, 63, 0.05);
+            border-radius: var(--border-radius);
+            border: 1px solid rgba(139, 69, 19, 0.1);
+        }
+        
+        .video-container {
+            margin: 25px 0;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            position: relative;
+            border: 1px solid rgba(139, 69, 19, 0.2);
+        }
+        
+        .video-container video {
+            width: 100%;
+            display: block;
+        }
+        
+        .video-placeholder {
+            width: 100%;
+            height: 350px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            border-radius: var(--border-radius);
+        }
+        
+        .video-placeholder i {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            color: var(--light-bg);
+        }
+        
+        .video-placeholder p {
+            font-size: 1.2rem;
+            text-align: center;
+            max-width: 80%;
+        }
+        
+        .video-upload {
+            margin-top: 15px;
+            text-align: center;
+        }
+        
+        .video-upload button {
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 1rem;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .video-upload button:hover {
+            background-color: var(--secondary-color);
+            transform: translateY(-2px);
+        }
+        
+        .quote {
+            padding: 20px;
+            margin: 25px 0;
+            background: linear-gradient(to right, rgba(139, 69, 19, 0.05), rgba(205, 133, 63, 0.05));
+            border-left: 4px solid var(--primary-color);
+            border-radius: 0 var(--border-radius) var(--border-radius) 0;
+            font-style: italic;
+            color: var(--text-color);
+            position: relative;
+        }
+        
+        .quote::before {
+            content: """;
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            font-size: 3rem;
+            color: var(--primary-color);
+            opacity: 0.2;
+            font-family: Georgia, serif;
+        }
+        
+        .dashboard {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+        
+        @media (min-width: 768px) {
+            .dashboard {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        
+        .opinion-list {
+            list-style-type: none;
+        }
+        
+        .opinion-list li {
+            padding: 15px;
+            margin-bottom: 15px;
+            background-color: rgba(205, 133, 63, 0.05);
+            border-radius: var(--border-radius);
+            border-left: 4px solid var(--accent-color);
+            transition: transform 0.2s ease;
+        }
+        
+        .opinion-list li:hover {
+            transform: translateX(5px);
+        }
+        
+        .opinion-list li.against {
+            border-left-color: #8B0000;
+        }
+        
+        .visualization-container {
+            margin-top: 20px;
+            overflow-x: auto;
+        }
+        
+        .chart {
+            height: 280px;
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-around;
+            padding: 20px 0;
+            background-color: rgba(205, 133, 63, 0.05);
+            border-radius: var(--border-radius);
+            margin-top: 15px;
+            border: 1px solid rgba(139, 69, 19, 0.1);
+        }
+        
+        .horizontal-chart {
+            flex-direction: column;
+            align-items: flex-start;
+            height: auto;
+            padding: 25px;
+        }
+        
+        .bar {
+            width: 50px;
+            background: linear-gradient(to top, var(--primary-color), var(--accent-color));
+            border-radius: 5px 5px 0 0;
+            position: relative;
+            transition: height 0.5s ease;
+        }
+        
+        .horizontal-bar {
+            width: 100%;
+            height: 35px;
+            margin-bottom: 20px;
+            background: linear-gradient(to right, var(--primary-color), var(--accent-color));
+            border-radius: 0 5px 5px 0;
+            position: relative;
+            transition: width 0.5s ease;
+        }
+        
+        .bar-label {
+            position: absolute;
+            bottom: -25px;
+            left: 0;
+            right: 0;
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--secondary-color);
+        }
+        
+        .horizontal-label {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: white;
+            font-weight: 500;
+            z-index: 2;
+            font-size: 0.9rem;
+        }
+        
+        .bar-value {
+            position: absolute;
+            top: -25px;
+            left: 0;
+            right: 0;
+            text-align: center;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+        
+        .horizontal-value {
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+        
+        .controls {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+        
+        button {
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 1rem;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        button:hover {
+            background-color: var(--secondary-color);
+            transform: translateY(-2px);
+        }
+        
+        .conclusion {
+            text-align: center;
+            padding: 40px 30px;
+            background: linear-gradient(135deg, rgba(139, 69, 19, 0.05), rgba(205, 133, 63, 0.05));
+            border-radius: var(--border-radius);
+            margin-top: 30px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .conclusion::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(to right, var(--primary-color), var(--secondary-color), var(--primary-color));
+        }
+        
+        .wisdom {
+            font-size: 1.6rem;
+            font-weight: 300;
+            margin: 25px 0;
+            line-height: 1.4;
+            color: var(--primary-color);
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+        }
+        
+        .author {
+            font-size: 1rem;
+            color: var(--secondary-color);
+            font-style: italic;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 50px;
+            color: var(--secondary-color);
+            font-size: 0.9rem;
+            border-top: 1px solid rgba(139, 69, 19, 0.2);
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin: 25px 0;
+        }
+        
+        .stat-card {
+            background: linear-gradient(to bottom right, rgba(139, 69, 19, 0.05), rgba(205, 133, 63, 0.05));
+            padding: 20px;
+            border-radius: var(--border-radius);
+            text-align: center;
+            border: 1px solid rgba(139, 69, 19, 0.1);
+        }
+        
+        .stat-number {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 8px;
+        }
+        
+        .stat-label {
+            font-size: 0.9rem;
+            color: var(--secondary-color);
+        }
+        
+        .chart-title {
+            text-align: center;
+            margin-bottom: 15px;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+        
+        .chart-subtitle {
+            text-align: center;
+            margin-top: 10px;
+            font-size: 0.9rem;
+            color: var(--secondary-color);
+        }
+        
+        .main-player {
+            background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 20px;
+            border-radius: var(--border-radius);
+            margin-bottom: 30px;
+            box-shadow: var(--shadow);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .player-controls {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            width: 100%;
+            justify-content: center;
+        }
+        
+        .main-play-btn {
+            background-color: white;
+            color: var(--primary-color);
+            border: none;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 1.5rem;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        
+        .main-play-btn:hover {
+            transform: scale(1.1);
+        }
+        
+        .player-info {
+            text-align: center;
+        }
+        
+        .player-info h3 {
+            font-size: 1.3rem;
+            margin-bottom: 5px;
+        }
+        
+        .player-info p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+        
+        .progress-bar {
+            width: 100%;
+            height: 6px;
+            background-color: rgba(255,255,255,0.3);
+            border-radius: 3px;
+            overflow: hidden;
+            margin-top: 10px;
+        }
+        
+        .progress {
+            height: 100%;
+            background-color: white;
+            width: 0%;
+            transition: width 0.1s linear;
+        }
+        
+        .volume-control {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        
+        .volume-control i {
+            color: white;
+        }
+        
+        .volume-slider {
+            width: 100px;
+            height: 4px;
+            background-color: rgba(255,255,255,0.3);
+            border-radius: 2px;
+            position: relative;
+            cursor: pointer;
+        }
+        
+        .volume-level {
+            height: 100%;
+            background-color: white;
+            width: 70%;
+            border-radius: 2px;
+        }
+        
+        .hidden-content {
+            display: none;
+        }
+        
+        .toggle-icon {
+            margin-left: auto;
+            font-size: 1.2rem;
+            transition: transform 0.3s ease;
+        }
+        
+        .toggle-icon.rotated {
+            transform: rotate(180deg);
+        }
+        
+        /* 新增样式 - 播客播放器 */
+        .podcast-player {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 25px;
+            border-radius: var(--border-radius);
+            margin-bottom: 30px;
+            box-shadow: var(--shadow);
+        }
+        
+        .podcast-info {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .podcast-cover {
+            width: 120px;
+            height: 120px;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-right: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        
+        .podcast-cover img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .podcast-details h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .podcast-details p {
+            font-size: 1rem;
+            opacity: 0.9;
+            margin-bottom: 5px;
+        }
+        
+        .podcast-controls {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: 20px;
+        }
+        
+        .podcast-time {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.9rem;
+            margin-top: 5px;
+        }
+        
+        .podcast-progress {
+            width: 100%;
+            height: 8px;
+            background-color: rgba(255,255,255,0.3);
+            border-radius: 4px;
+            overflow: hidden;
+            margin: 10px 0;
+            cursor: pointer;
+        }
+        
+        .podcast-progress-filled {
+            height: 100%;
+            background-color: white;
+            width: 0%;
+            transition: width 0.1s linear;
+        }
+        
+        /* 新增样式 - 歌曲卡片 */
+        .song-card-container {
+            position: relative;
+            height: 350px;
+            margin-bottom: 30px;
+            perspective: 1000px;
+        }
+        
+        .song-card {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: var(--card-bg);
+            border-radius: var(--border-radius);
+            padding: 30px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: transform 0.6s ease;
+            backface-visibility: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border: 2px solid transparent;
+        }
+        
+        .song-card.active {
+            border-color: var(--primary-color);
+            transform: rotateY(0deg);
+            z-index: 2;
+        }
+        
+        .song-card.next {
+            transform: rotateY(180deg);
+            z-index: 1;
+        }
+        
+        .song-card-cover {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-bottom: 20px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+        
+        .song-card-cover img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .song-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: var(--primary-color);
+        }
+        
+        .song-card p {
+            font-size: 1rem;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+        }
+        
+        .song-card-controls {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+        
+        .card-nav {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        
+        .nav-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: var(--accent-color);
+            opacity: 0.5;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-dot.active {
+            opacity: 1;
+            transform: scale(1.2);
+        }
+        
+        /* 新增样式 - 动态数字 */
+        .dynamic-number {
+            display: inline-block;
+        }
+        
+        /* 新增样式 - 卡片音量控制 */
+        .card-volume-control {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 10px;
+        }
+        
+        .card-volume-slider {
+            width: 80px;
+            height: 4px;
+            background-color: rgba(139, 69, 19, 0.2);
+            border-radius: 2px;
+            position: relative;
+            cursor: pointer;
+        }
+        
+        .card-volume-level {
+            height: 100%;
+            background-color: var(--primary-color);
+            width: 70%;
+            border-radius: 2px;
+        }
+        
+        .card-volume-icon {
+            color: var(--primary-color);
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .subtitle {
+                font-size: 1.1rem;
+            }
+            
+            .card {
+                padding: 20px;
+            }
+            
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .artist-info {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .artist-avatar {
+                margin-right: 0;
+                margin-bottom: 15px;
+            }
+            
+            .video-placeholder {
+                height: 250px;
+            }
+            
+            .player-controls {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .podcast-info {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .podcast-cover {
+                margin-right: 0;
+                margin-bottom: 15px;
+            }
+            
+            .song-card-cover {
+                width: 150px;
+                height: 150px;
+            }
+            
+            .song-card-controls {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="university-info">贵州大学经济学院AI+数字金融，教师陈雁</div>
+            <h1>AI乡村音乐播客</h1>
+            <p class="subtitle">Billboard登顶现象与音乐审美变革</p>
+        </header>
+        
+        <!-- 歌曲卡片部分 -->
+        <section class="card">
+            <h2><i class="fas fa-music"></i> AI乡村音乐代表作</h2>
+            
+            <div class="song-card-container">
+                <div class="song-card active" data-song="Livir on Borrowed Time">
+                    <div class="song-card-cover">
+                        <img src="music/Breaking Rust.jpg" alt="Livir on Borrowed Time">
+                    </div>
+                    <h3>Livir on Borrowed Time</h3>
+                    <p>3,992,263 次播放</p>
+                    <div class="song-card-controls">
+                        <button class="play-btn" data-audio="audio1"><i class="fas fa-play"></i></button>
+                        <div class="card-volume-control">
+                            <i class="fas fa-volume-up card-volume-icon"></i>
+                            <div class="card-volume-slider" data-audio="audio1">
+                                <div class="card-volume-level" data-audio="audio1"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="song-card next" data-song="Walk My Walk">
+                    <div class="song-card-cover">
+                        <img src="music/Breaking Rust.jpg" alt="Walk My Walk">
+                    </div>
+                    <h3>Walk My Walk</h3>
+                    <p>2,903,666 次播放</p>
+                    <div class="song-card-controls">
+                        <button class="play-btn" data-audio="audio2"><i class="fas fa-play"></i></button>
+                        <div class="card-volume-control">
+                            <i class="fas fa-volume-up card-volume-icon"></i>
+                            <div class="card-volume-slider" data-audio="audio2">
+                                <div class="card-volume-level" data-audio="audio2"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="song-card next" data-song="Whiskey don't talk back">
+                    <div class="song-card-cover">
+                        <img src="music/Breaking Rust.jpg" alt="Whiskey don't talk back">
+                    </div>
+                    <h3>Whiskey don't talk back</h3>
+                    <p>1,330,816 次播放</p>
+                    <div class="song-card-controls">
+                        <button class="play-btn" data-audio="audio3"><i class="fas fa-play"></i></button>
+                        <div class="card-volume-control">
+                            <i class="fas fa-volume-up card-volume-icon"></i>
+                            <div class="card-volume-slider" data-audio="audio3">
+                                <div class="card-volume-level" data-audio="audio3"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card-nav">
+                <div class="nav-dot active" data-index="0"></div>
+                <div class="nav-dot" data-index="1"></div>
+                <div class="nav-dot" data-index="2"></div>
+            </div>
+            
+            <!-- 音频播放器 -->
+            <div class="audio-container">
+                <audio id="audio1" class="audio-player" controls>
+                    <source src="music/Livir on Borrowed Time.mp3" type="audio/mpeg">
+                    您的浏览器不支持音频元素。
+                </audio>
+                <audio id="audio2" class="audio-player" controls>
+                    <source src="music/Walk My Walk.mp3" type="audio/mpeg">
+                    您的浏览器不支持音频元素。
+                </audio>
+                <audio id="audio3" class="audio-player" controls>
+                    <source src="music/Whiskey don't talk back.mp3" type="audio/mpeg">
+                    您的浏览器不支持音频元素。
+                </audio>
+            </div>
+        </section>
+        
+        <!-- AI音乐创作解析部分 - 播客形式 -->
+        <section class="card">
+            <h2><i class="fas fa-podcast"></i> AI音乐创作解析</h2>
+            <p>以下是关于AI音乐创作的详细解析播客，探讨了AI如何改变音乐产业格局以及未来的发展趋势。</p>
+            
+            <div class="podcast-player">
+                <div class="podcast-info">
+                    <div class="podcast-cover">
+                        <img src="music/AI音乐播客.jpg" alt="AI音乐创作解析">
+                    </div>
+                    <div class="podcast-details">
+                        <h3>AI音乐创作解析</h3>
+                        <p>AI乡村音乐现象深度解析</p>
+                        <p>时长: 25:30</p>
+                    </div>
+                </div>
+                
+                <div class="podcast-controls">
+                    <button class="main-play-btn" id="podcastPlayBtn">
+                        <i class="fas fa-play"></i>
+                    </button>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up" id="podcastVolumeIcon"></i>
+                        <div class="volume-slider" id="podcastVolumeSlider">
+                            <div class="volume-level" id="podcastVolumeLevel"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="podcast-progress" id="podcastProgress">
+                    <div class="podcast-progress-filled" id="podcastProgressFilled"></div>
+                </div>
+                
+                <div class="podcast-time">
+                    <span id="currentTime">0:00</span>
+                    <span id="duration">25:30</span>
+                </div>
+                
+                <!-- 播客视频 -->
+                <video id="blogVideo" style="display:none;">
+                    <source src="music/AI音乐.mp4" type="video/mp4">
+                    您的浏览器不支持视频播放。
+                </video>
+            </div>
+        </section>
+        
+        <!-- 以下部分默认隐藏，点击标题展开 -->
+        <section class="card">
+            <h2 id="toggleContent"><i class="fas fa-music"></i> 更多内容 <i class="fas fa-chevron-down toggle-icon"></i></h2>
+            
+            <div class="hidden-content" id="hiddenContent">
+                <!-- Xania Monet部分 -->
+                <div class="artist-info">
+                    <div class="artist-avatar">
+                        <img src="music/Xania Monet.jpg" alt="Xania Monet">
+                    </div>
+                    <div class="artist-details">
+                        <h3>Xania Monet</h3>
+                        <p><span class="dynamic-number" data-target="1300000">0</span>+ 月度听众 • AI歌手（背后有真人创作者）</p>
+                    </div>
+                </div>
+                
+                <p>Xania Monet是一个典型的人机协作案例，它背后有位真人创作者——31岁的美国诗人兼设计师Telisha Nikki Jones。Jones负责全部歌词创作，再通过Suno AI音乐生成平台将文字转化为旋律与人声。</p>
+                
+                <p>歌词100%源自Jones的亲身经历与情感，比如《How Was I Supposed to Know》这首歌，灵感就来自Jones童年失去父亲的真实伤痛。</p>
+                
+                <p>这其实是一种很聪明的商业模式：<strong>人负责情感与故事，AI负责执行与效率，两者各取所长。</strong> Jones把自己最擅长的部分（写词、讲故事）做到极致，然后把自己不擅长的部分（编曲、演唱、混音）交给AI.</p>
+                
+                <div class="quote">
+                    "歌词和主题由人创作，旋律和演唱由AI生成，那你说这算人的作品，还是AI的作品？"
+                </div>
+                
+                <!-- Breaking Rust部分 -->
+                <h3 style="margin-top: 30px;">Breaking Rust现象</h3>
+                
+                <div class="artist-info">
+                    <div class="artist-avatar">
+                        <img src="music/Breaking Rust.jpg" alt="Breaking Rust">
+                    </div>
+                    <div class="artist-details">
+                        <h3>Breaking Rust</h3>
+                        <p><span class="dynamic-number" data-target="2029634">0</span> 月度听众 • AI虚拟歌手</p>
+                    </div>
+                </div>
+                
+                <p>当《Walk My Walk》在办公室播放时，如果不是事先知道，大多数人意识不到这是AI创作的歌曲。这首歌是典型的美式乡村风格，吉他、鼓点、萨克斯，带着乡村音乐特有的沙哑质感。</p>
+                
+                <p>歌词也不复杂，就是"你走你的路，我走我的路"的态度表达，很符合乡村音乐的叛逆气质。演唱者显示是AI虚拟歌手Breaking Rust——这个名字本身就很有意思，Breaking是"打破、突破"，Rust是"铁锈"，可以引申为"陈旧、过时的东西"。</p>
+                
+                <table class="song-list">
+                    <thead>
+                        <tr>
+                            <th>排名</th>
+                            <th>歌曲</th>
+                            <th>播放量</th>
+                            <th>时长</th>
+                            <th>播放</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="popular">1</td>
+                            <td>Livir on Borrowed Time</td>
+                            <td><span class="dynamic-number" data-target="3992263">0</span></td>
+                            <td>329.4</td>
+                            <td><button class="play-btn" data-audio="audio1"><i class="fas fa-play"></i></button></td>
+                        </tr>
+                        <tr>
+                            <td class="popular">2</td>
+                            <td>Walk My Walk</td>
+                            <td><span class="dynamic-number" data-target="2903666">0</span></td>
+                            <td>333.5</td>
+                            <td><button class="play-btn" data-audio="audio2"><i class="fas fa-play"></i></button></td>
+                        </tr>
+                        <tr>
+                            <td class="popular">3</td>
+                            <td>Whiskey don't talk back</td>
+                            <td><span class="dynamic-number" data-target="1330816">0</span></td>
+                            <td>356.2</td>
+                            <td><button class="play-btn" data-audio="audio3"><i class="fas fa-play"></i></button></td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <!-- 登顶榜单部分 -->
+                <h3 style="margin-top: 30px;">登顶榜单但遭抨击</h3>
+                
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">#1</div>
+                        <div class="stat-label">Billboard乡村数字单曲销售榜</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number"><span class="dynamic-number" data-target="2000000">0</span>+</div>
+                        <div class="stat-label">Spotify月度听众</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number"><span class="dynamic-number" data-target="4500000">0</span>+</div>
+                        <div class="stat-label">三周播放量</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">100万</div>
+                        <div class="stat-label">真人歌手Colby Acuff对比</div>
+                    </div>
+                </div>
+                
+                <p>这首歌登上了Billboard乡村数字单曲销售榜的榜首。在Spotify上，它的月度听众超过200万，三周播放量破450万次。这个数字超过了刚发布新专辑的真人乡村歌手Colby Acuff（月度听众刚过100万）。</p>
+                
+                <div class="quote">
+                    "一首AI生成的乡村歌曲正在霸占Billboard榜单，这应该让我们所有人愤怒。" —— Whiskey Riff
+                </div>
+                
+                <p>美国乡村音乐文化媒体Whiskey Riff发了一篇措辞严厉的文章，指出真人歌手Ella Langley的新单曲《Choosin' Texas》本来能拿下冠军，结果被这首AI歌曲挤到了第二名。这不是假设性的损失，而是真金白银的曝光机会和收入，被一个算法抢走了。</p>
+                
+                <!-- AI歌曲创作细节 -->
+                <h3 style="margin-top: 30px;">AI歌曲的创作细节</h3>
+                <p>这是一首100%由AI创作和演唱的歌曲，是算法模型通过学习大量乡村音乐数据生成的。</p>
+                
+                <h4 style="margin: 20px 0 10px 0;">歌词创作</h4>
+                <p>AI刻画了一位"被生活打击过，牛仔裤沾满泥巴，但仍坚持到底"的硬汉形象。AI在学习了无数乡村音乐歌词后，发现某些句子特别符合这类带有叛逆精神的歌曲，例如"不为加入你们的圈子而出卖灵魂"(Ain't selling my soul for a seat at your table)。</p>
+                
+                <h4 style="margin: 20px 0 10px 0;">作曲与演唱</h4>
+                <p>AI模拟乡村音乐常见的旋律和伴奏，自主选择适合意境的乐器。在不知情的情况下，即便是专业人士，也很难从旋律中分辨出这是AI的作品。</p>
+                
+                <p>最令人惊艳的是AI合成的虚拟人声，听起来深沉沙哑，充满沧桑感。这不是模仿任何一位真人歌手，而是AI学习了几千名真实歌手的声音特征后，自己合成了一个"不存在于现实世界，却拥有真实质感"的嗓音。</p>
+                
+                <h4 style="margin: 20px 0 10px 0;">形象设计</h4>
+                <p>除了歌声之外，运营团队还精心为这个AI歌手打造了一个栩栩如生的西部牛仔形象。这个在2025年10月中旬才上线的AI歌手，在很短的时间内就获得了大量关注，Instagram粉丝超过三万人，YouTube也有两万多人关注。</p>
+                
+                <div class="quote">
+                    "哪怕知道这是AI作品，但我就是喜欢这首歌，我才不管是谁创造的。" —— 用户留言
+                </div>
+                
+                <!-- 观点对比 -->
+                <div class="dashboard">
+                    <div class="card">
+                        <h3><i class="fas fa-thumbs-up"></i> 支持AI音乐的观点</h3>
+                        <ul class="opinion-list">
+                            <li>AI音乐为音乐创作带来新的可能性，拓展了艺术边界</li>
+                            <li>AI能够分析大量数据，创作出符合大众口味的作品</li>
+                            <li>降低音乐创作门槛，让更多人能够参与音乐创作</li>
+                            <li>AI可以模拟不同风格，帮助音乐人探索新方向</li>
+                            <li>技术发展不可阻挡，音乐产业需要适应新趋势</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card">
+                        <h3><i class="fas fa-thumbs-down"></i> 反对AI音乐的观点</h3>
+                        <ul class="opinion-list">
+                            <li class="against">AI音乐缺乏人类情感和真实体验，作品缺乏深度</li>
+                            <li class="against">可能威胁传统音乐人的生计，造成行业失业</li>
+                            <li class="against">音乐作品同质化，削弱音乐多样性</li>
+                            <li class="against">版权和原创性问题难以界定</li>
+                            <li class="against">过度依赖算法可能导致审美单一化</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- 数据可视化 -->
+                <h3 style="margin-top: 30px;">AI音乐创作数据可视化 (2025年)</h3>
+                <p>以下图表展示了AI音乐在Billboard榜单上的表现以及与传统音乐创作方式的对比。</p>
+                
+                <div class="controls">
+                    <button id="btn-chart1">AI音乐榜单表现</button>
+                    <button id="btn-chart2">音乐类型分布</button>
+                    <button id="btn-chart3">创作效率对比</button>
+                </div>
+                
+                <div class="visualization-container">
+                    <div id="chart1" class="chart">
+                        <!-- 柱状图将通过JavaScript动态生成 -->
+                    </div>
+                    <div id="chart2" class="chart" style="display: none;">
+                        <!-- 饼图将通过JavaScript动态生成 -->
+                    </div>
+                    <div id="chart3" class="horizontal-chart" style="display: none;">
+                        <!-- 水平条形图将通过JavaScript动态生成 -->
+                    </div>
+                </div>
+                
+                <div class="chart-subtitle" id="chart-subtitle1">AI歌曲在Billboard榜单上的数量逐年增长，2025年达到67首</div>
+                <div class="chart-subtitle" id="chart-subtitle2" style="display: none;">2025年AI音乐中，流行音乐占比最高，达35%</div>
+                <div class="chart-subtitle" id="chart-subtitle3" style="display: none;">纯AI创作效率最高，仅需5小时完成一首歌</div>
+                
+                <!-- 乡村音乐与AI适配性 -->
+                <h3 style="margin-top: 30px;">乡村音乐与AI创作的适配性</h3>
+                <p>乡村音乐以其真实情感和叙事性著称，这与AI创作方式形成鲜明对比。然而，AI可以通过分析经典乡村音乐作品，学习其模式和特征，生成具有乡村风格的作品。</p>
+                
+                <p>关键挑战在于如何让AI理解并表达乡村音乐特有的情感深度和文化背景。一些音乐人正在尝试将AI作为创作工具，结合人类的情感输入，创造出既有乡村音乐特色又有创新元素的作品.</p>
+                
+                <div class="quote">
+                    "97%的人无法分辨AI生成音乐与人类创作音乐的差异。" —— 针对9000人的调查结果
+                </div>
+                
+                <p>这就引出了一个很有意思的问题：如果一首歌听起来不错、能打动人，后来你发现它是AI做的，你还会喜欢它吗？或者换个角度，我们评判一首歌好不好，到底该看什么？是看它好不好听，还是看它是谁做的？</p>
+                
+                <!-- 结论 -->
+                <div class="conclusion">
+                    <h3>如何评判好音乐？</h3>
+                    <p>随着AI音乐的发展，我们需要重新审视音乐的评价标准。传统的评判标准如原创性、艺术性、情感表达等仍然重要，但也需要考虑技术创新的价值。</p>
+                    
+                    <p>或许，未来的音乐评判应该更加多元化，既尊重传统音乐创作的价值，也接纳新技术带来的可能性。最终，听众的接受度和音乐带来的情感共鸣仍然是评判音乐好坏的重要标准。</p>
+                    
+                    <div class="wisdom">
+                        "艺术的价值不在于它的创造者，而在于它唤起的情感共鸣。"
+                    </div>
+                    <p class="author">—— 音乐审美哲学</p>
+                    
+                    <p style="margin-top: 30px;">对于Breaking Rust的《Walk My Walk》到底好不好听，建议你自己去听听，然后做出自己的判断。毕竟，你的耳朵和你的感受，才是最真实的评判标准。</p>
+                </div>
+            </div>
+        </section>
+        
+        <footer>
+            <p>© 2025 贵州大学经济学院AI+数字金融 | 数据基于真实案例研究</p>
+        </footer>
+    </div>
+
+    <script>
+        // 图表数据 - 更新到2025年
+        const chartData = {
+            chart1: {
+                title: "AI音乐在Billboard榜单表现 (2021-2025)",
+                data: [
+                    { label: "2021", value: 15 },
+                    { label: "2022", value: 28 },
+                    { label: "2023", value: 42 },
+                    { label: "2024", value: 58 },
+                    { label: "2025", value: 67 }
+                ]
+            },
+            chart2: {
+                title: "2025年AI音乐类型分布",
+                data: [
+                    { label: "流行", value: 35 },
+                    { label: "电子", value: 25 },
+                    { label: "嘻哈", value: 20 },
+                    { label: "乡村", value: 12 },
+                    { label: "摇滚", value: 8 }
+                ]
+            },
+            chart3: {
+                title: "创作效率对比 (完成一首歌的小时数)",
+                data: [
+                    { label: "传统创作", value: 120 },
+                    { label: "AI辅助", value: 60 },
+                    { label: "纯AI创作", value: 5 }
+                ]
+            }
+        };
+
+        // 绘制柱状图
+        function renderBarChart(containerId, data) {
+            const container = document.getElementById(containerId);
+            container.innerHTML = '';
+            
+            const maxValue = Math.max(...data.map(item => item.value));
+            
+            data.forEach(item => {
+                const barHeight = (item.value / maxValue) * 100;
+                
+                const bar = document.createElement('div');
+                bar.className = 'bar';
+                bar.style.height = `0%`;
+                
+                const valueLabel = document.createElement('div');
+                valueLabel.className = 'bar-value';
+                valueLabel.textContent = item.value;
+                
+                const label = document.createElement('div');
+                label.className = 'bar-label';
+                label.textContent = item.label;
+                
+                bar.appendChild(valueLabel);
+                bar.appendChild(label);
+                container.appendChild(bar);
+                
+                // 添加动画效果
+                setTimeout(() => {
+                    bar.style.height = `${barHeight}%`;
+                }, 100);
+            });
+        }
+
+        // 绘制饼图（简化版，使用柱状图模拟）
+        function renderPieChart(containerId, data) {
+            const container = document.getElementById(containerId);
+            container.innerHTML = '';
+            
+            const colors = ['#8B4513', '#D2691E', '#CD853F', '#A0522D', '#DEB887'];
+            
+            data.forEach((item, index) => {
+                const bar = document.createElement('div');
+                bar.className = 'bar';
+                bar.style.height = `0%`;
+                bar.style.background = `linear-gradient(to top, ${colors[index]}, ${colors[index]}99)`;
+                
+                const valueLabel = document.createElement('div');
+                valueLabel.className = 'bar-value';
+                valueLabel.textContent = `${item.value}%`;
+                
+                const label = document.createElement('div');
+                label.className = 'bar-label';
+                label.textContent = item.label;
+                
+                bar.appendChild(valueLabel);
+                bar.appendChild(label);
+                container.appendChild(bar);
+                
+                // 添加动画效果
+                setTimeout(() => {
+                    bar.style.height = `${item.value}%`;
+                }, 100);
+            });
+        }
+
+        // 绘制水平条形图
+        function renderHorizontalBarChart(containerId, data) {
+            const container = document.getElementById(containerId);
+            container.innerHTML = '';
+            
+            const maxValue = Math.max(...data.map(item => item.value));
+            
+            data.forEach(item => {
+                const barWidth = (item.value / maxValue) * 100;
+                
+                const bar = document.createElement('div');
+                bar.className = 'horizontal-bar';
+                bar.style.width = `0%`;
+                
+                const label = document.createElement('div');
+                label.className = 'horizontal-label';
+                label.textContent = item.label;
+                
+                const valueLabel = document.createElement('div');
+                valueLabel.className = 'horizontal-value';
+                valueLabel.textContent = `${item.value}小时`;
+                
+                bar.appendChild(label);
+                bar.appendChild(valueLabel);
+                container.appendChild(bar);
+                
+                // 添加动画效果
+                setTimeout(() => {
+                    bar.style.width = `${barWidth}%`;
+                }, 100);
+            });
+        }
+
+        // 数字爬升动画
+        function animateNumbers() {
+            const numberElements = document.querySelectorAll('.dynamic-number');
+            
+            numberElements.forEach(element => {
+                const target = parseInt(element.getAttribute('data-target'));
+                const duration = 1500; // 动画持续时间
+                const step = target / (duration / 16); // 每16ms增加的值
+                let current = 0;
+                
+                const timer = setInterval(() => {
+                    current += step;
+                    if (current >= target) {
+                        current = target;
+                        clearInterval(timer);
+                    }
+                    
+                    // 格式化数字显示
+                    if (target >= 1000000) {
+                        element.textContent = Math.floor(current / 1000000) + '百万';
+                    } else if (target >= 1000) {
+                        element.textContent = Math.floor(current / 1000) + '千';
+                    } else {
+                        element.textContent = Math.floor(current);
+                    }
+                }, 16);
+            });
+        }
+
+        // 初始化页面
+        document.addEventListener('DOMContentLoaded', function() {
+            // 内容切换功能
+            const toggleContent = document.getElementById('toggleContent');
+            const hiddenContent = document.getElementById('hiddenContent');
+            const toggleIcon = document.querySelector('.toggle-icon');
+            
+            toggleContent.addEventListener('click', function() {
+                if (hiddenContent.style.display === 'block') {
+                    hiddenContent.style.display = 'none';
+                    toggleIcon.classList.remove('rotated');
+                } else {
+                    hiddenContent.style.display = 'block';
+                    toggleIcon.classList.add('rotated');
+                    
+                    // 初始化图表
+                    renderBarChart('chart1', chartData.chart1.data);
+                    
+                    // 启动数字动画
+                    setTimeout(animateNumbers, 500);
+                }
+            });
+            
+            // 歌曲卡片切换
+            const songCards = document.querySelectorAll('.song-card');
+            const navDots = document.querySelectorAll('.nav-dot');
+            let currentCardIndex = 0;
+            
+            function showCard(index) {
+                // 隐藏所有卡片
+                songCards.forEach(card => {
+                    card.classList.remove('active');
+                    card.classList.add('next');
+                });
+                
+                // 显示当前卡片
+                songCards[index].classList.remove('next');
+                songCards[index].classList.add('active');
+                
+                // 更新导航点
+                navDots.forEach(dot => dot.classList.remove('active'));
+                navDots[index].classList.add('active');
+                
+                currentCardIndex = index;
+                
+                // 隐藏所有音频播放器
+                document.querySelectorAll('.audio-player').forEach(player => {
+                    player.style.display = 'none';
+                    player.pause();
+                    player.currentTime = 0;
+                });
+                
+                // 重置所有播放按钮
+                document.querySelectorAll('.play-btn').forEach(btn => {
+                    btn.innerHTML = '<i class="fas fa-play"></i>';
+                    btn.classList.remove('playing');
+                });
+            }
+            
+            // 导航点点击事件
+            navDots.forEach((dot, index) => {
+                dot.addEventListener('click', function() {
+                    showCard(index);
+                });
+            });
+            
+            // 图表按钮事件
+            document.getElementById('btn-chart1').addEventListener('click', function() {
+                document.getElementById('chart1').style.display = 'flex';
+                document.getElementById('chart2').style.display = 'none';
+                document.getElementById('chart3').style.display = 'none';
+                document.getElementById('chart-subtitle1').style.display = 'block';
+                document.getElementById('chart-subtitle2').style.display = 'none';
+                document.getElementById('chart-subtitle3').style.display = 'none';
+                renderBarChart('chart1', chartData.chart1.data);
+            });
+            
+            document.getElementById('btn-chart2').addEventListener('click', function() {
+                document.getElementById('chart1').style.display = 'none';
+                document.getElementById('chart2').style.display = 'flex';
+                document.getElementById('chart3').style.display = 'none';
+                document.getElementById('chart-subtitle1').style.display = 'none';
+                document.getElementById('chart-subtitle2').style.display = 'block';
+                document.getElementById('chart-subtitle3').style.display = 'none';
+                renderPieChart('chart2', chartData.chart2.data);
+            });
+            
+            document.getElementById('btn-chart3').addEventListener('click', function() {
+                document.getElementById('chart1').style.display = 'none';
+                document.getElementById('chart2').style.display = 'none';
+                document.getElementById('chart3').style.display = 'block';
+                document.getElementById('chart-subtitle1').style.display = 'none';
+                document.getElementById('chart-subtitle2').style.display = 'none';
+                document.getElementById('chart-subtitle3').style.display = 'block';
+                renderHorizontalBarChart('chart3', chartData.chart3.data);
+            });
+            
+            // 播客播放控制
+            const podcastPlayBtn = document.getElementById('podcastPlayBtn');
+            const blogVideo = document.getElementById('blogVideo');
+            const podcastProgress = document.getElementById('podcastProgress');
+            const podcastProgressFilled = document.getElementById('podcastProgressFilled');
+            const currentTime = document.getElementById('currentTime');
+            const duration = document.getElementById('duration');
+            const podcastVolumeSlider = document.getElementById('podcastVolumeSlider');
+            const podcastVolumeLevel = document.getElementById('podcastVolumeLevel');
+            const podcastVolumeIcon = document.getElementById('podcastVolumeIcon');
+            
+            // 初始化播客音量
+            let podcastVolume = 0.7;
+            blogVideo.volume = podcastVolume;
+            podcastVolumeLevel.style.width = (podcastVolume * 100) + '%';
+            
+            // 播客音量控制
+            podcastVolumeSlider.addEventListener('click', function(e) {
+                const rect = this.getBoundingClientRect();
+                const percent = (e.clientX - rect.left) / rect.width;
+                podcastVolume = Math.max(0, Math.min(1, percent));
+                blogVideo.volume = podcastVolume;
+                podcastVolumeLevel.style.width = (podcastVolume * 100) + '%';
+                
+                // 更新音量图标
+                updateVolumeIcon(podcastVolumeIcon, podcastVolume);
+            });
+            
+            podcastPlayBtn.addEventListener('click', function() {
+                if (blogVideo.paused) {
+                    blogVideo.play().then(() => {
+                        podcastPlayBtn.innerHTML = '<i class="fas fa-pause"></i>';
+                    }).catch(error => {
+                        console.error('视频播放失败:', error);
+                        alert('视频加载失败，请检查网络连接或尝试刷新页面。');
+                    });
+                } else {
+                    blogVideo.pause();
+                    podcastPlayBtn.innerHTML = '<i class="fas fa-play"></i>';
+                }
+            });
+            
+            // 视频进度更新
+            blogVideo.addEventListener('timeupdate', function() {
+                const percent = (blogVideo.currentTime / blogVideo.duration) * 100;
+                podcastProgressFilled.style.width = percent + '%';
+                
+                // 更新时间显示
+                const currentMinutes = Math.floor(blogVideo.currentTime / 60);
+                const currentSeconds = Math.floor(blogVideo.currentTime % 60);
+                currentTime.textContent = `${currentMinutes}:${currentSeconds < 10 ? '0' : ''}${currentSeconds}`;
+            });
+            
+            // 视频加载完成后设置总时长
+            blogVideo.addEventListener('loadedmetadata', function() {
+                const totalMinutes = Math.floor(blogVideo.duration / 60);
+                const totalSeconds = Math.floor(blogVideo.duration % 60);
+                duration.textContent = `${totalMinutes}:${totalSeconds < 10 ? '0' : ''}${totalSeconds}`;
+            });
+            
+            // 点击进度条跳转
+            podcastProgress.addEventListener('click', function(e) {
+                const rect = this.getBoundingClientRect();
+                const percent = (e.clientX - rect.left) / rect.width;
+                blogVideo.currentTime = percent * blogVideo.duration;
+            });
+            
+            // 视频结束时重置按钮
+            blogVideo.addEventListener('ended', function() {
+                podcastPlayBtn.innerHTML = '<i class="fas fa-play"></i>';
+                podcastProgressFilled.style.width = '0%';
+                currentTime.textContent = '0:00';
+            });
+            
+            // 音频播放控制
+            const playButtons = document.querySelectorAll('.play-btn');
+            const audioPlayers = document.querySelectorAll('.audio-player');
+            const cardVolumeSliders = document.querySelectorAll('.card-volume-slider');
+            const cardVolumeLevels = document.querySelectorAll('.card-volume-level');
+            const cardVolumeIcons = document.querySelectorAll('.card-volume-icon');
+            
+            // 初始化卡片音频音量
+            const audioVolumes = {};
+            audioPlayers.forEach(audio => {
+                audioVolumes[audio.id] = 0.7;
+                audio.volume = 0.7;
+            });
+            
+            cardVolumeLevels.forEach(level => {
+                level.style.width = '70%';
+            });
+            
+            // 卡片音量控制
+            cardVolumeSliders.forEach(slider => {
+                slider.addEventListener('click', function(e) {
+                    const rect = this.getBoundingClientRect();
+                    const percent = (e.clientX - rect.left) / rect.width;
+                    const volume = Math.max(0, Math.min(1, percent));
+                    const audioId = this.getAttribute('data-audio');
+                    const audio = document.getElementById(audioId);
+                    
+                    audioVolumes[audioId] = volume;
+                    audio.volume = volume;
+                    
+                    // 更新音量条
+                    const volumeLevel = this.querySelector('.card-volume-level');
+                    volumeLevel.style.width = (volume * 100) + '%';
+                    
+                    // 更新音量图标
+                    const volumeIcon = this.parentElement.querySelector('.card-volume-icon');
+                    updateVolumeIcon(volumeIcon, volume);
+                });
+            });
+            
+            playButtons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.stopPropagation(); // 阻止事件冒泡，避免触发卡片点击事件
+                    
+                    const audioId = this.getAttribute('data-audio');
+                    const audio = document.getElementById(audioId);
+                    
+                    // 停止所有其他音频
+                    audioPlayers.forEach(player => {
+                        if (player.id !== audioId) {
+                            player.pause();
+                            player.style.display = 'none';
+                            player.currentTime = 0;
+                        }
+                    });
+                    
+                    // 重置所有按钮
+                    playButtons.forEach(btn => {
+                        btn.innerHTML = '<i class="fas fa-play"></i>';
+                        btn.classList.remove('playing');
+                    });
+                    
+                    // 切换当前音频
+                    if (audio.paused) {
+                        audio.play().then(() => {
+                            audio.style.display = 'block';
+                            this.innerHTML = '<i class="fas fa-pause"></i>';
+                            this.classList.add('playing');
+                        }).catch(error => {
+                            console.error('音频播放失败:', error);
+                            alert('音频加载失败，请检查网络连接或尝试刷新页面。');
+                        });
+                    } else {
+                        audio.pause();
+                        audio.style.display = 'none';
+                        this.innerHTML = '<i class="fas fa-play"></i>';
+                        this.classList.remove('playing');
+                    }
+                    
+                    // 音频结束时重置按钮
+                    audio.addEventListener('ended', function() {
+                        audio.style.display = 'none';
+                        button.innerHTML = '<i class="fas fa-play"></i>';
+                        button.classList.remove('playing');
+                    });
+                });
+            });
+            
+            // 预加载音频
+            audioPlayers.forEach(audio => {
+                audio.load();
+            });
+            
+            // 更新音量图标函数
+            function updateVolumeIcon(iconElement, volume) {
+                if (volume === 0) {
+                    iconElement.className = 'fas fa-volume-mute';
+                } else if (volume < 0.5) {
+                    iconElement.className = 'fas fa-volume-down';
+                } else {
+                    iconElement.className = 'fas fa-volume-up';
+                }
+            }
+        });
+    </script>
+</body>
+</html>
